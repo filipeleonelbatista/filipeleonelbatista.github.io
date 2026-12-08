@@ -6,7 +6,7 @@ const translations = {
     projects: 'Projetos',
     youtube: 'Canal no Youtube',
     connect: 'Conecte-se',
-    profileBio: 'Desenvolvedor Full Stack com +7 anos de experiência em React, Node.js, React Native e TypeScript. Especialista em desenvolvimento web, mobile e integrações com IA.',
+    profileBio: 'Desenvolvedor Full Stack Sênior com foco em IA em produtos financeiros críticos. React.js, Next.js, TypeScript, NestJS e React Native em plataformas globais (14 países), com Spec-Driven Development, testes automatizados e CI/CD.',
     resumeAI: 'Resume AI CV',
     resumeAIDesc: 'Análise e geração de currículos inteligentes usando IA.',
     atendiazap: 'AtendIAZap',
@@ -57,7 +57,7 @@ const translations = {
     projects: 'Projects',
     youtube: 'YouTube Channel',
     connect: 'Connect',
-    profileBio: 'Full Stack Developer with +7 years of experience in React, Node.js, React Native and TypeScript. Specialist in web, mobile development and AI integrations.',
+    profileBio: 'Senior Full Stack Developer focused on AI in mission-critical financial products. React.js, Next.js, TypeScript, NestJS and React Native on global platforms (14 countries), with Spec-Driven Development, automated testing and CI/CD.',
     resumeAI: 'Resume AI CV',
     resumeAIDesc: 'AI-powered resume analysis and generation for job applications.',
     atendiazap: 'AtendIAZap',
@@ -117,7 +117,7 @@ const urlTranslations = {
     'facebook-url': 'https://facebook.com/filipeleonelbatista',
     'curriculo-url': './Curriculo.pdf',
     'kb-dev-sites-url': 'https://kbdevsite.vercel.app/',
-    'whatsapp-ai-url': 'https://atendiazap.com.br/',
+    'whatsapp-ai-url': 'https://atendiazap.vercel.app/',
     'resume-ai-cv-url': 'https://resume-ai-cv.vercel.app/',
     'finances-url': 'https://minhasfinancas.vercel.app/'
   },
@@ -133,7 +133,7 @@ const urlTranslations = {
     'facebook-url': 'https://facebook.com/filipeleonelbatista',
     'curriculo-url': './Resume.pdf',
     'kb-dev-sites-url': 'https://kbdevsite.vercel.app/',
-    'whatsapp-ai-url': 'https://atendiazap.com.br/',
+    'whatsapp-ai-url': 'https://atendiazap.vercel.app/',
     'resume-ai-cv-url': 'https://resume-ai-cv.vercel.app/',
     'finances-url': 'https://minhasfinancas.vercel.app/'
   }

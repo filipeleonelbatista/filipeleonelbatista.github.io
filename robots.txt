@@ -1,8 +1,24 @@
-# *
+# Todos os crawlers (busca, IA e usuários) são bem-vindos
 User-agent: *
 Allow: /
 
-# Host
-Host: https://filipeleonelbatista.github.io/
+# Crawlers de IA — busca e respostas generativas
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+Allow: /
+
+# Crawlers de IA — treinamento de modelos
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+Allow: /
 
 Sitemap: https://filipeleonelbatista.github.io/sitemap.xml
