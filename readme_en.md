@@ -3,46 +3,124 @@
 <h1 align="left">👋 Hi, I'm Filipe de Leonel Batista</h1>
 
 <p align="left">
-  <strong>Full Stack Developer</strong> with <strong>+5 years</strong> of experience in <strong>ReactJS</strong>, <strong>React Native</strong>, and <strong>Next.js</strong>. Specialist in creating scalable web and mobile applications, focusing on high performance, security, and usability. Expertise in microservices architecture, API integrations, WebSockets, and Artificial Intelligence.
+  <strong>Senior Full Stack Developer</strong>
+  <em>(AI, React.js, TypeScript, Node.js/NestJS)</em>
+</p>
+
+<p align="left">
+  Senior Full Stack Developer focused on integrating AI into mission-critical financial products. Experienced with React.js, Next.js, TypeScript, NestJS, and React Native, working on global platforms across 14 countries with complex integrations, automated testing, and CI/CD. Practitioner of Spec-Driven Development and AI agent orchestration with guardrails. Advanced English (B2).
+</p>
+
+<p align="left">
+  <a href="mailto:filipe.x2016@gmail.com">filipe.x2016@gmail.com</a> •
+  <a href="https://www.linkedin.com/in/filipeleonelbatista">linkedin.com/in/filipeleonelbatista</a> •
+  <a href="https://github.com/filipeleonelbatista">github.com/filipeleonelbatista</a> •
+  <a href="https://wa.me/5551992736445">WhatsApp +55 (51) 99273-6445</a>
 </p>
 
 ## 🔎 About Me
 
-* 🎯 <strong>Success History:</strong> Led projects for companies like Recrutei, Stefanini Group, Moben, Interprocess, and Salux, delivering <strong>responsive interfaces</strong> and optimized <strong>user experiences</strong> that increased retention by up to <strong>30%</strong>.
-* ⚙️ <strong>Tech Stack:</strong> TypeScript, React, Next.js, Redux, Node.js, Express, Python (Flask), Socket.IO, Docker, PostgreSQL, MongoDB, Tailwind CSS, Material UI, Storybook.
-* 🚀 <strong>High Performance:</strong> Reduced loading times by up to <strong>40%</strong> through bundle optimizations, lazy loading, and SSR with Next.js.
-* 🔧 <strong>Scalability & Maintainability:</strong> Microservices architecture, containerization (Docker), CI/CD with GitHub Actions, and continuous deployment on Vercel/Heroku.
-* 🌐 <strong>Languages:</strong> Native Portuguese and Advanced English (C1).
+* 🎯 <strong>Focus:</strong> Integrating AI into mission-critical financial products, working on global platforms across <strong>14 countries</strong> with complex integrations, automated testing, and CI/CD.
+* 🤖 <strong>AI & Engineering:</strong> Spec-Driven Development (SDD), BMAD, Context Engineering, and AI agent orchestration (Claude Code, OpenAI Codex, Cursor) with AI Code Review guardrails.
+* ⚙️ <strong>Tech Stack:</strong> React.js, Next.js, React Native, TypeScript, Jest, Node.js, Express.js, REST APIs, Socket.IO, Tailwind CSS, shadcn/ui, MUI, Styled Components, MySQL, Firebase, Artificial Intelligence, Python, Redux, Context API, React Router, React Query.
+* 🧹 <strong>Quality:</strong> Clean Code, SOLID, and Clean Architecture.
+* 🌐 <strong>Languages:</strong> Brazilian Portuguese (native) and Advanced English (B2).
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35" width="47" alt="React" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="35" width="47" alt="Next.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="35" width="47" alt="Node.js" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="35" width="47" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35" width="47" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="35" width="47" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="35" width="47" alt="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="35" width="47" alt="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="35" width="47" alt="NestJS" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="35" width="47" alt="Tailwind CSS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="35" width="47" alt="Firebase" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35" width="47" alt="Python" />
 </div>
 
 ---
 
 ## 💼 Professional Experience
 
-### CI&T - Front-end Engineer React
-*Aug 2025 – Today*
+### CI&T – Senior Full Stack Developer
 
-I work on a strategic project for a leading global multinational in the beverage sector, where I am part of a multidisciplinary squad responsible for developing large-scale digital experiences with a focus on usability, performance, and sustainable architecture. My main responsibilities include developing modern interfaces using React.js, TypeScript, and Styled Components, integrating with REST APIs and corporate services in a global environment, creating reusable and accessible components following clean code standards and good architectural practices, and participating in agile processes and code reviews to ensure quality and technical consistency.
+*Aug 2025 – Sep 2026 • Brazil (Remote)*
 
-### Recrutei – Frontend React Developer
-*Aug 2024 – Dec 2024*
+Worked on the development of a global B2B payments and financial services platform responsible for billions of dollars in transactions for retailers in more than 14 countries. Joined a product squad within one of the world's largest consumer goods multinationals (AB InBev), working across frontend, backend, and infrastructure. Adopted an SDD (Spec-Driven Development) workflow with BMAD and coding agents (Claude Code, OpenAI Codex, Cursor) to maintain quality and predictability in a mission-critical financial product.
 
-Participated in implementing the Ultra feature, which incorporated AI-based analyses to increase recruitment process accuracy. I was responsible for developing the complete Ultra job creation flow and intelligent candidate listing, displaying matching scores based on ideal profile alignment. This functionality resulted in approximately 12% increase in hiring accuracy, driving customer migration to AI plans and contributing to about 18% new customer conversion.
+On the frontend, developed the payments WebView, a React.js + TypeScript application embedded in a mobile app, supporting credit card, PIX, digital wallets, bank transfers, and cash payments across multiple countries and providers (Stripe, Pagar.me, PIX, and others). On the backend, contributed to the NestJS BFF, which centralizes payment routing, anti-fraud logic, geolocation, Optimizely integration, and the abstraction of multiple providers behind a unified interface.
 
-### Stefanini Group – Frontend React/React Native Developer
-*Sep 2022 – Jul 2024*
+Also contributed to the evolution of the Finances Page (Next.js), which provides retailers with their transaction history, credit information, credit notes, and payment instructions. The product is used in markets including Brazil, Mexico, Argentina, Europe, North America, and Asia.
 
-Worked on developing and maintaining a benefits club application for a global supermarket chain, serving 12 brands and impacting approximately 4 million customers. I was responsible for designing and implementing a new experience for viewing statements and benefits, allowing customers to easily access information about their purchases and benefits usage. The initiative resulted in a significant increase in benefit redemptions, contributing to around R$ 800,000 in club member sales at launch.
+**Key Responsibilities**
+
+* Full-stack development with React.js, TypeScript, and NestJS for a product operating across 14 countries and multiple currencies.
+* Orchestrated AI agents using executable specifications, bounded context, and review guardrails, reducing rework during code reviews.
+* Migrated server-state management to TanStack Query (React Query), eliminating legacy Redux slices and reducing duplicate requests.
+* Investigated and resolved critical regressions in mobile payment flows, with test coverage and devbox evidence.
+* Implemented an IBGE proxy in the BFF with a 24-hour cache, replacing direct frontend calls and improving resilience.
+* Supported deployment infrastructure across development, staging, and production environments (SIT/UAT/PROD) in multiple regions; participated in code reviews and agile ceremonies with a global team.
+
+**Technologies:** React.js, TypeScript, NestJS, Next.js, TanStack Query, Context API, Styled Components, REST APIs, Microfrontends, Jest, React Hook Form, Azure DevOps, SDD, BMAD, Claude Code, OpenAI Codex, Cursor, Context Engineering, AI Code Review & Guardrails.
+
+### Recrutei – Candidate Ranking System (ATS) – React.js Front-end Developer
+
+*Aug 2024 – Dec 2024 • Brazil (Remote)*
+
+Participated in the rollout of the Ultra feature, which incorporated AI-powered analysis to improve recruitment accuracy. Owned the end-to-end development of the Ultra job creation flow, as well as the intelligent candidate listing, displaying match scores based on alignment with the ideal candidate profile. This feature resulted in an approximately 12% increase in hiring accuracy, encouraged customers to migrate to AI plans, and contributed to approximately 18% conversion among new customers.
+
+**Key Responsibilities**
+
+* Developed and maintained applications using React.js, Vue.js, Storybook, Styled Components, and Tailwind CSS.
+* Collaborated on design system and UI/UX initiatives to standardize the interface.
+* Documented processes and features using ClickUp, Bitbucket, and Figma.
+
+**Technologies:** React.js, Storybook, Styled Components, Tailwind CSS, Vue.js.
+
+### Stefanini – Front-end Developer (React.js / React Native)
+
+*Sep 2022 – Jul 2024 • Brazil (Remote)*
+
+For a major global supermarket chain, worked on the creation and evolution of two products: a mobile benefits club app and a web application for managing orders in electronics stores. Developed interfaces that streamlined benefit redemption and statement review, optimizing performance for entry-level devices and improving the React Native experience. Also helped build a store experience integrating internal SAP and TOTVS systems through robust APIs, using React.js and TypeScript, and creating reports to support decision-making. The solutions reached approximately 4 million users, generated BRL 800,000 in sales during the benefits club launch, and increased store operational productivity by 20% through improved service workflows and management reporting.
+
+**Key Responsibilities**
+
+* Mobile & Web Development: built and maintained screens in React Native (Redux, Formik, Yup, NativeBase, Paper UI) and React.js (Material UI, Redux), ensuring high performance and usability.
+* Backend Integrations: consumed and standardized C# / SQL Server APIs (Swagger) to communicate with SAP, TOTVS, and internal services.
+* Reporting & Analytics: generated customized Excel spreadsheets from API data to support management decision-making.
+
+**Technologies:** React Native, React.js, TypeScript, Redux, Formik, Yup, NX, Material UI, NativeBase, Paper UI, C#, SQL Server, Swagger, Jira, Vite.
+
+### Moben – Full Stack Developer
+
+*Jul 2021 – Sep 2022 • São Paulo, Brazil (Remote)*
+
+Worked at a real estate startup where a lean team of five was responsible for serving approximately 1,000 customers. Developed and maintained both the user interface and application backend, with a focus on the rental contract generation workflow. This feature resulted in more than 300 signed contracts, streamlined communication with tenants through automated payment messages, and provided landlords with greater predictability and peace of mind.
+
+**Key Responsibilities**
+
+* Built and maintained React.js applications integrated with Firebase, delivering a fast and responsive user experience.
+* Built services with Node.js and Express.js using TypeScript, including Cron Jobs for process automation, PDF generation, and payment slip delivery.
+* Developed and maintained payment system integrations with Pagar.me.
+* Integrated Take Blip to send WhatsApp messages, improving communication with tenants.
+* Refined and optimized email templates to make customer communications friendlier and more effective.
+
+**Technologies:** React.js, Firebase, Node.js, Express.js, TypeScript, Pagar.me, Take Blip.
+
+### Salux Technology – Software Developer
+
+*Apr 2019 – Apr 2021 • Brazil (On-site)*
+
+Worked at a company specializing in hospital management solutions, contributing to the development, maintenance, and integration of the Salux System, widely used by public and private healthcare institutions. Worked with technologies such as C#, Oracle, and PowerBuilder, helping ensure the system's continuity and evolution, as well as providing technical support for customer service deployments.
+
+**Key Responsibilities**
+
+* Developed C# APIs to integrate the Salux System with external platforms, increasing interoperability with hospital and government systems.
+* Maintained business rules directly in the Oracle database, ensuring data integrity and system performance.
+* Maintained and enhanced legacy system features using PowerBuilder 11.5.
+* Produced technical and functional documentation in Jira and Confluence, improving process organization and traceability.
+* Supported the configuration and deployment of Web Services in customer environments, assisting communication between internal and external systems.
+
+**Technologies:** C#, PowerBuilder, Oracle, REST APIs, Jira, Confluence, Web Services.
 
 [🔗 Download my complete CV (PDF)](./Resume.pdf)
 
@@ -50,25 +128,80 @@ Worked on developing and maintaining a benefits club application for a global su
 
 ## 🌟 Featured Projects
 
-* **Resume AI CV:** AI-powered resume analysis and generation to maximize job matching. [See more](https://resume-ai-cv.vercel.app)
-* **My Finances:** Web application for family financial management, with smart alerts and customized dashboard. [See more](https://minhasfinancas.vercel.app)
-* **AtendIAZap:** Automated message sending tool with AI, increasing engagement by **45%**. [See more](https://atendiazap.com.br)
+### Minhas Finanças — AI-Powered Personal Finance Management
+
+*Jun 2026 – Sep 2026* • [https://minhasfinancas.vercel.app/](https://minhasfinancas.vercel.app/)
+
+Developed a personal finance management application combining a React.js web app and a React Native mobile app, allowing users to record income and expenses, track net worth over time, and receive personalized AI-generated financial analyses. The mobile app was published on Google Play and has active users, while the web version provides a complete desktop management experience. The OpenAI API generates tailored reports and insights based on users' financial data, supporting short- and long-term decisions.
+
+**Key Responsibilities**
+
+* Web development with React.js + TypeScript, featuring a responsive interface focused on usability.
+* Mobile development with React Native + Expo + TypeScript, published on Google Play.
+* Integrated the OpenAI API to generate personalized financial reports and AI-powered insights.
+* Modeled and managed income, expense, and category data, including tracking visualizations.
+* Styled the applications with Tailwind CSS and built reusable components across web and mobile.
+
+**Technologies:** React.js, React Native, TypeScript, Expo, Tailwind CSS, OpenAI API, Generative AI, Personal Finance Management, Google Play.
+
+### Resume AI CV — Tailor Your Resume to Any Job with AI
+
+*Apr 2025 – Jul 2025* • [https://resume-ai-cv.vercel.app/](https://resume-ai-cv.vercel.app/)
+
+Developed an application that generates AI-tailored resumes, helping candidates navigate Applicant Tracking Systems (ATS) and stand out in recruitment processes. The tool guides users step by step, suggesting improvements based on the target job description, using generative AI (Gemini). It generates content from job descriptions and produces modern, responsive resumes optimized for automated screening systems and ready for printing or PDF export.
+
+**Key Responsibilities**
+
+* Generated tailored content based on job descriptions using the Google Gemini AI SDK.
+* Developed with Next.js 15 (SSR and API Routes), TypeScript, Tailwind CSS, and shadcn/ui, focusing on performance and accessibility.
+* Implemented secure authentication with Firebase + NextAuth.
+* Implemented monetization with Stripe and Mercado Pago (subscriptions and PIX).
+* Added observability and error tracking with Sentry.
+* Optimized resumes for ATS parsing, ready for printing or PDF export.
+* Additional stack: Zustand, Radix UI, Framer Motion, ESLint, Zod/Yup.
+
+**Technologies:** Next.js 15, TypeScript, Tailwind CSS, shadcn/ui, Firebase, NextAuth, Google Gemini AI SDK, Stripe, Mercado Pago, Sentry, Zustand, Radix UI, Framer Motion, ESLint, Zod/Yup, Generative AI, ATS Optimization.
+
+### AtendIAZap – Bulk Messaging and AI-Powered Customer Support
+
+*Jan 2025 – Apr 2025* • [https://atendiazap.vercel.app/](https://atendiazap.vercel.app/)
+
+Developed a robust desktop solution for WhatsApp messaging automation, AI-powered customer support, and intelligent contact management, designed for small businesses without dedicated support teams. The tool supports bulk messaging with variables and attachments, personalized 24/7 AI support through Gemini using a knowledge base and custom instructions, as well as message templates and recurring contact lists imported from Excel. The workflow is designed to be simple, secure, and scalable, with pause/resume automation and configurable intervals to help reduce the risk of WhatsApp blocks. Monetization is handled through Mercado Pago subscriptions and license management.
+
+**Key Responsibilities**
+
+* Bulk messaging via WhatsApp Web with support for variables and attachments, using configurable intervals intended to reduce blocking risk.
+* AI-powered customer support with Gemini, based on a knowledge base and customized instructions.
+* Integrated whatsapp-web.js for automation and Mercado Pago for subscriptions and license management.
+* Created message templates and recurring contact lists with Excel import.
+* Implemented automatic contact extraction from WhatsApp groups.
+* Built a modern, responsive, customizable interface using Electron, TypeScript, Vite, React.js, Tailwind CSS, and shadcn/ui.
+
+**Technologies:** Electron, TypeScript, Vite, React.js, Tailwind CSS, shadcn/ui, whatsapp-web.js, Gemini (Generative AI), Mercado Pago, WhatsApp Automation, License Management.
 
 ---
 
 ## 🎓 Education
 
 * **Bachelor of Applied Science – Software Development**
-  BYU Idaho | Jul 2024 – Jul 2027
+  BYU-Idaho | Jul 2024 – Jul 2027
 
-Currently enrolled in the bachelor's program that integrates three certificates – Web and Computer Programming, Web Development, and Software Development – which, together with General Education courses, provide a robust and practical foundation for software development and web applications. The course emphasizes practical project development, covering everything from conception and design to implementation and testing, preparing me to face real challenges in multinational companies and startups in the IT sector.
+Program comprising three certificates — Web and Computer Programming, Web Development, and Software Development — with a strong emphasis on hands-on projects. The program covers the full software development lifecycle (planning, design, implementation, and testing), preparing students to work in multinational companies and technology startups.
 
-* HTML5, CSS3, and JavaScript: Building and styling dynamic web pages, emphasizing responsive and interactive interface creation.
-* DOM manipulation and frameworks: Applying modern front-end development techniques like React JS, Vue, and Angular.
-* C# and .NET: Studies focused on robust application development, software testing, and software engineering best practices.
-* Data Structures and Algorithms Concepts: Applied to solve complex problems and develop efficient solutions.
-* SQL and NoSQL: Fundamentals for database design, implementation, and management, plus integration with web applications.
-* Introduction to Web Services Development: Creation and consumption of APIs and web services for dynamic applications
+**Technologies:** HTML5, CSS3, JavaScript, React.js, Vue.js, Angular, C#, .NET, SQL, NoSQL, Data Structures, Algorithms, REST APIs, Web Services.
+
+## 🗣️ Languages
+
+* **Brazilian Portuguese** – Native
+* **English** – Advanced (B2)
+
+## 📜 Certifications
+
+* Agentic Software Development – SDD & BMAD — CI&T (2026)
+* Model Context Protocol: Advanced Topics — Anthropic (2026)
+* Claude Code in Action — Anthropic (2026)
+* Building with the Claude API — Anthropic (2026)
+* Gen AI Basics — CI&T (2026)
 
 ---
 
